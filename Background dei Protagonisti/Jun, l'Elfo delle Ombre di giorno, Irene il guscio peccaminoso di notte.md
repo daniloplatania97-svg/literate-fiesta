@@ -1,0 +1,4 @@
+Razza: ex Elfo, ora Notturno
+Lore: Legato al piano delle ombre tramite abuso, lo legano all'anima di Gertruda che diviene un guscio vuoto, presa infatti in ostaggio da Strahd come trappola per gli avventurieri, viene salvato da Priscilla e Zick, lui ci muore durante la fuga.
+Lo vogliono fare scappare perchè è destinato a diventare uno strumento di Strahd
+Mary la matta è una sarta a Barovia, la sua casa è disabitata al di fuori di lei, messa male, disperata  stringendo una bambola di pezza, il gioco preferito di Gertruda. Se Jun dovesse toccare lei avrebbe dei vaghi ricordi della mamma che tesse un mantello per lei, o la bambola avrebbe dei vaghi ricordi di lei che gioca con la bambola, la lascia cadere per terra ed esce. se insistono e la madre guarda negli occhi di Jun per un attimo lei cambia espressione riconoscendo un frammento di sua figlia ma non dice nulla.
